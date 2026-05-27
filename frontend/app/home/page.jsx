@@ -52,7 +52,7 @@ const Page = () => {
         <span className="flex items-center gap-[5px]">
           {" "}
           <span className="material-symbols-outlined text-3xl">globe_uk</span>
-          INTERNATIONAL SHIPPING
+          INTERNATIONAL SHIPPINGs
         </span>
 
         <span className="flex items-center gap-[5px]">
