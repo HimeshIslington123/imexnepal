@@ -10,7 +10,7 @@ const Navbar = () => {
       {/* Desktop Navbar */}
       <div className="hidden md:flex items-center justify-between p-[20px] bg-white">
         <h1 className="text-red-800 font-semibold text-[25px]">
-          IMEX cargo
+          IMEX cargos
         </h1>
 
         <div className="flex items-center gap-[20px]">
